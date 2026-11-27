@@ -12,7 +12,7 @@ const saveScoreBtn = document.getElementById("saveScore");
 const scoresList = document.getElementById("scoresList");
 
 // ==== JSONBIN CONFIG ====
-const API_KEY = "$2a$10$DtvJ.cRYmWQwaxY7ZPbEl.Itwtyh2fZjipxKjO/oAQRWHhzSuGDYa";
+const API_KEY = "";
 const BIN_ID = "68b755c9d0ea881f406fbd27";
 const API_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}`;
 
